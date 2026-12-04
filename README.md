@@ -94,10 +94,7 @@ A group of friends suffer a yachting accident and take refuge on a cruiser drift
 The brash James T. Kirk tries to live up to his father's legacy with Mr. Spock keeping him in check as a vengeful Romulan from the future creates black holes to destroy the Federation one planet at a time.
 
 [Terminator Salvation](https://www.imdb.com/title/tt0438488/) (2009)⭐\
-As the machines prepare for a final attack, John Connor and a mysterious stranger delve into the heart of Skynet and uncover a terrible secret involving the annihilation of mankind.\
-🔗 The Terminator (1984)
-🔗 Terminator 2: Judgment Day (1991)
-🔗 Terminator 3: Rise of the Machines (2003)
+As the machines prepare for a final attack, John Connor and a mysterious stranger delve into the heart of Skynet and uncover a terrible secret involving the annihilation of mankind.
 
 [Los cronocrímenes](https://www.imdb.com/title/tt0480669/) / _Timecrimes_ (2007)⚡\
 A man accidentally gets into a time machine and travels back in time nearly an hour. Finding himself will be the first of a series of disasters of unforeseeable consequences.
@@ -128,10 +125,7 @@ Four friends/fledgling entrepreneurs, knowing that there's something bigger and 
 Evan Treborn suffers blackouts during significant events of his life. As he grows up, he finds a way to remember these lost memories and a supernatural way to alter his life by reading his journal.
 
 [Terminator 3: Rise of the Machines](https://www.imdb.com/title/tt0181852/) (2003)\
-John Connor must face a female Terminatrix with power over all the machines. But a new Terminator unit a T-850 sent back through time will guide him through the coming battle.\
-🔗 The Terminator (1984)
-🔗 Terminator 2: Judgment Day (1991)
-🔗 Terminator Salvation (2009)
+John Connor must face a female Terminatrix with power over all the machines. But a new Terminator unit a T-850 sent back through time will guide him through the coming battle.
 
 [Minority Report](https://www.imdb.com/title/tt0181689/) (2002)⭐\
 John works with the PreCrime police which stop crimes before they take place, with the help of three 'PreCogs' who can foresee crimes. Events ensue when John finds himself framed for a future murder.
@@ -151,33 +145,21 @@ A psychiatrist makes multiple trips through time to save a woman that was murder
 In a future world devastated by disease, a convict is sent back in time to gather information about the man-made virus that wiped out most of the human population on the planet.
 
 [Terminator 2: Judgment Day](https://www.imdb.com/title/tt0103064/) (1991)⭐\
-A cyborg, identical to the one who failed to kill Sarah Connor, must now protect her ten year old son John from an even more advanced and powerful cyborg.\
-🔗 The Terminator (1984)
-🔗 Terminator 3: Rise of the Machines (2003)
-🔗 Terminator Salvation (2009)
+A cyborg, identical to the one who failed to kill Sarah Connor, must now protect her ten year old son John from an even more advanced and powerful cyborg.
 
 [Back to the Future Part III](https://www.imdb.com/title/tt0099088/) (1990)⭐\
-Stranded in 1955, Marty McFly learns about the death of Doc Brown in 1885 and must travel back in time to save him. With no fuel readily available for the DeLorean, the two must figure how to escape the Old West before Emmett is murdered.\
-🔗 Back to the Future (1985)
-🔗 Back to the Future Part II (1989)
+Stranded in 1955, Marty McFly learns about the death of Doc Brown in 1885 and must travel back in time to save him. With no fuel readily available for the DeLorean, the two must figure how to escape the Old West before Emmett is murdered.
 
 ### 1980s /3
 
 [Back to the Future Part II](https://www.imdb.com/title/tt0096874/) (1989)⭐\
-After visiting 2015, Marty McFly must repeat his visit to 1955 to prevent disastrous changes to 1985...without interfering with his first trip.\
-🔗 Back to the Future (1985)
-🔗 Back to the Future Part III (1990)
+After visiting 2015, Marty McFly must repeat his visit to 1955 to prevent disastrous changes to 1985...without interfering with his first trip.
 
 [Back to the Future](https://www.imdb.com/title/tt0088763/) (1985)⭐\
-Marty McFly, a 17-year-old high school student, is accidentally sent 30 years into the past in a time-traveling DeLorean invented by his close friend, the maverick scientist Doc Brown.\
-🔗 Back to the Future Part II (1989)
-🔗 Back to the Future Part III (1990)
+Marty McFly, a 17-year-old high school student, is accidentally sent 30 years into the past in a time-traveling DeLorean invented by his close friend, the maverick scientist Doc Brown.
 
 [The Terminator](https://www.imdb.com/title/tt0088247/) (1984)⭐\
-A human soldier is sent from 2029 to 1984 to stop an almost indestructible cyborg killing machine, sent from the same year, which has been programmed to execute a young woman whose unborn son is the key to humanity's future salvation.\
-🔗 Terminator 2: Judgment Day (1991)
-🔗 Terminator 3: Rise of the Machines (2003)
-🔗 Terminator Salvation (2009)
+A human soldier is sent from 2029 to 1984 to stop an almost indestructible cyborg killing machine, sent from the same year, which has been programmed to execute a young woman whose unborn son is the key to humanity's future salvation.
 
 ## TV-Series
 
@@ -287,15 +269,13 @@ Jane wakes up in a strange attic, bound and tied to a chair, she has no idea whe
 A retired Special Forces officer is trapped in a never-ending time loop on the day of his death.
 
 [Happy Death Day 2U](https://www.imdb.com/title/tt8155288/) (2019)\
-Tree Gelbman discovers that dying over and over was surprisingly easier than the dangers that lie ahead.\
-🔗 Happy Death Day (2017)
+Tree Gelbman discovers that dying over and over was surprisingly easier than the dangers that lie ahead.
 
 [H0us3](https://www.imdb.com/title/tt9055630/) (2018)\
 A group of friends for meeting, a secret for disclosing, a nightmare for starting.
 
 [Happy Death Day](https://www.imdb.com/title/tt5308322/) (2017)\
-A college student must relive the day of her murder over and over again, in a loop that will end only when she discovers her killer's identity.\
-🔗 Happy Death Day 2U (2019)
+A college student must relive the day of her murder over and over again, in a loop that will end only when she discovers her killer's identity.
 
 [One-Minute Time Machine](https://www.imdb.com/title/tt3620860/) (2014)\
 James is all too eager to put his one-minute time machine to use in winning the heart of Regina, until he discovers the unexpected consequences of his actions.
@@ -338,40 +318,50 @@ Time-travel stories explore logical contradictions, circular causality, and unco
 
 A movie may explore several concepts simultaneously.
 
-- **Logical Paradoxes.** Situations in which time travel or knowledge of the future creates an apparent logical contradiction.
-  - **Grandfather Paradox (Self-Erasure Paradox).** Changing the past prevents the very circumstances that made the change possible. If a traveler prevents their own existence or journey, how could they have traveled back in the first place? Includes self-interference scenarios such as Polchinski's Paradox.\
-    **Examples:** Back to the Future (1985), Looper (2012).
-  - **Foreknowledge Paradox (Prediction vs. Free Will).** Knowing a seemingly inevitable future influences the decisions that lead to it. Can someone deliberately prevent an event that has already been predicted with certainty? The apparent contradiction depends on whether the prediction is truly infallible.\
-    **Examples:** Minority Report (2002), Time Lapse (2014), Volition (2019).
-- **Causal Paradoxes.** Situations in which cause and effect form circular relationships, challenging conventional notions of origin and causation.
-  - **Bootstrap Paradox (Ontological / Information Paradox).** An object, piece of information, or idea exists within a closed causal loop without a clearly identifiable external origin. The future creates the past, which in turn creates the future.\
-    **Examples:** Interstellar (2014), Dark (2017-2020), Predestination (2013).
-  - **Predestination Paradox (Self-Fulfilling Prophecy).** Attempts to prevent or change a future event become the very cause of that event. Actions intended to break the cycle instead complete it.\
-    **Examples:** 12 Monkeys (1995), Los cronocrímenes / Timecrimes (2007), The Terminator (1984).
-  - **Genealogical Paradox (Self-Ancestry Loop).** Time travel creates circular family relationships in which a person becomes their own ancestor or participates in an ancestry loop without a conventional beginning. A specialized form of the Bootstrap Paradox.\
-    **Examples:** Predestination (2013), Dark (2017-2020).
-- **Temporal Models & Narrative Mechanisms.** Models of time and storytelling devices that generate, explain, or resolve apparent paradoxes. These are not necessarily paradoxes themselves.
-  - **Fixed Timeline (Novikov Self-Consistency Principle).** The past cannot be changed. Every action taken by a time traveler has always been part of history, preserving a single internally consistent timeline.\
-    **Examples:** Harry Potter and the Prisoner of Azkaban (2004), Tenet (2020).
-  - **Mutable Timeline (Butterfly Effect).** Changes to the past alter subsequent events, potentially rewriting the present and future. Small interventions can produce dramatically different outcomes.\
-    **Examples:** The Butterfly Effect (2004), Back to the Future (1985), Frequency (2000).
-  - **Branching Timelines (Alternate Realities).** Changes to history create or lead into alternative timelines rather than necessarily overwriting the original. Different versions of events can coexist.\
-    **Examples:** Star Trek (2009), Source Code (2011), Coherence (2013).
-  - **Repeating Time Loop (Temporal Recursion).** A period of time repeats, allowing characters to experience the same events multiple times, sometimes with different outcomes. Repetition alone does not constitute a logical paradox.\
-    **Examples:** Edge of Tomorrow (2014), ARQ (2016), Day Break (2006-2007).
-  - **Retrocausality (Backward Causation).** Events, actions, or information from the future influence events in the past, reversing the conventional direction of cause and effect.\
-    **Examples:** Tenet (2020), Interstellar (2014).
-  - **Multiple Temporal Selves (Overlapping Timelines).** Different temporal versions of the same person coexist or interact, creating complex relationships between identity, causality, and personal history.\
-    **Examples:** Primer (2004), Los cronocrímenes / Timecrimes (2007), Triangle (2009).
-  - **Nonlinear Temporal Perception.** Characters experience, remember, or perceive events outside their conventional chronological order. Knowledge of future events raises questions about determinism and free will without necessarily involving physical time travel.\
-    **Example:** Arrival (2016).
+#### Logical Paradoxes
+
+Situations in which time travel or knowledge of the future creates an apparent logical contradiction.
+
+- **Grandfather Paradox (Self-Erasure Paradox).** Changing the past prevents the very circumstances that made the change possible. If a traveler prevents their own existence or journey, how could they have traveled back in the first place? Includes self-interference scenarios such as Polchinski's Paradox.\
+**Examples:** Back to the Future (1985), Looper (2012).
+- **Foreknowledge Paradox (Prediction vs. Free Will).** Knowing a seemingly inevitable future influences the decisions that lead to it. Can someone deliberately prevent an event that has already been predicted with certainty? The apparent contradiction depends on whether the prediction is truly infallible.\
+**Examples:** Minority Report (2002), Time Lapse (2014), Volition (2019).
+
+#### Causal Paradoxes
+
+Situations in which cause and effect form circular relationships, challenging conventional notions of origin and causation.
+
+- **Bootstrap Paradox (Ontological / Information Paradox).** An object, piece of information, or idea exists within a closed causal loop without a clearly identifiable external origin. The future creates the past, which in turn creates the future.\
+**Examples:** Interstellar (2014), Dark (2017-2020), Predestination (2013).
+- **Predestination Paradox (Self-Fulfilling Prophecy).** Attempts to prevent or change a future event become the very cause of that event. Actions intended to break the cycle instead complete it.\
+**Examples:** 12 Monkeys (1995), Los cronocrímenes / Timecrimes (2007), The Terminator (1984).
+- **Genealogical Paradox (Self-Ancestry Loop).** Time travel creates circular family relationships in which a person becomes their own ancestor or participates in an ancestry loop without a conventional beginning. A specialized form of the Bootstrap Paradox.\
+**Examples:** Predestination (2013), Dark (2017-2020).
+
+#### Temporal Models & Narrative Mechanisms
+
+Models of time and storytelling devices that generate, explain, or resolve apparent paradoxes. These are not necessarily paradoxes themselves.
+
+- **Fixed Timeline (Novikov Self-Consistency Principle).** The past cannot be changed. Every action taken by a time traveler has always been part of history, preserving a single internally consistent timeline.\
+**Examples:** Harry Potter and the Prisoner of Azkaban (2004), Tenet (2020).
+- **Mutable Timeline (Butterfly Effect).** Changes to the past alter subsequent events, potentially rewriting the present and future. Small interventions can produce dramatically different outcomes.\
+**Examples:** The Butterfly Effect (2004), Back to the Future (1985), Frequency (2000).
+- **Branching Timelines (Alternate Realities).** Changes to history create or lead into alternative timelines rather than necessarily overwriting the original. Different versions of events can coexist.\
+**Examples:** Star Trek (2009), Source Code (2011), Coherence (2013).
+- **Repeating Time Loop (Temporal Recursion).** A period of time repeats, allowing characters to experience the same events multiple times, sometimes with different outcomes. Repetition alone does not constitute a logical paradox.\
+**Examples:** Edge of Tomorrow (2014), ARQ (2016), Day Break (2006-2007).
+- **Retrocausality (Backward Causation).** Events, actions, or information from the future influence events in the past, reversing the conventional direction of cause and effect.\
+**Examples:** Tenet (2020), Interstellar (2014).
+- **Multiple Temporal Selves (Overlapping Timelines).** Different temporal versions of the same person coexist or interact, creating complex relationships between identity, causality, and personal history.\
+**Examples:** Primer (2004), Los cronocrímenes / Timecrimes (2007), Triangle (2009).
+- **Nonlinear Temporal Perception.** Characters experience, remember, or perceive events outside their conventional chronological order. Knowledge of future events raises questions about determinism and free will without necessarily involving physical time travel.\
+**Example:** Arrival (2016).
 
 ### Format
 
 ```plain
 [Title](imdb-link) {/ _alternative-title_} (xxxx{-yyyy end-year} year-of-release){emoji-marks}\
 Description.{\}
-{🔗 title-of-linked-movie (release year)} {🔗 ...}{\}
 {🔎 possible-points-of-interest}{\}
 {▶ plot-explanations}
 ```
